@@ -1,0 +1,77 @@
+{
+  "title": "Band Darwaza",
+  "format": "original Hindi suspense scene",
+  "target_duration_sec": 75,
+  "aspect_ratio": "16:9",
+  "resolution": "1920x1080",
+  "fps": 24,
+  "language": "Hindi",
+  "style": "premium simplified 3D toon",
+  "cast": [
+    {
+      "name": "Meera",
+      "age": 29,
+      "hair": "waist-length jet-black, centre parting, low braid over right shoulder, red elastic",
+      "wardrobe": "mustard kurti, deep teal dupatta, dark jeans",
+      "jewellery": "silver jhumkas, two red bangles right wrist"
+    },
+    {
+      "name": "Kabir",
+      "age": 17,
+      "hair": "short black side parting",
+      "wardrobe": "navy hoodie, grey cargo pants"
+    }
+  ],
+  "budget_gate": {
+    "pilot_shots": [
+      "S004",
+      "S007",
+      "S010"
+    ],
+    "approval_required_before_batch": true
+  },
+  "deliverables": [
+    "one final MP4",
+    "thumbnail",
+    "QC report",
+    "defect/fix log"
+  ],
+  "caption_mode": "off",
+  "caption_rule": "Only enable on explicit user request; then exact word-level alignment, multi-color current-word highlight, ±0.12s target, >±0.25s hard fail, editable caption file.",
+  "autonomous_assumptions": {
+    "audience": "Hindi mobile suspense viewers",
+    "platform": "YouTube 16:9",
+    "mood": "monsoon night suspense",
+    "style_reason": "low-poly 3D for readable expressions and reusable set"
+  },
+  "style_selection": {
+    "primary": "low-poly 3D",
+    "accent": "silhouette for ghost evidence",
+    "prompt_block": "premium low-poly 3D toon, faceted geometry, flat shading, dark outlines, sculpted strand-group hair, motivated practical lighting"
+  },
+  "physics_systems": [
+    "rain gravity and wind",
+    "wet floor friction/reflection",
+    "braid and dupatta follow-through",
+    "bangle gravity",
+    "door latch contact"
+  ],
+  "ghost": {
+    "reveal_level": "1-2",
+    "evidence": [
+      "anklet sound",
+      "door movement",
+      "wet footprint",
+      "light flicker"
+    ],
+    "visible_monster": false
+  },
+  "exploded_view": {
+    "needed": false
+  },
+  "defect_fix_loop": {
+    "required": true,
+    "log": "templates/defect-fix-log.md",
+    "ship_known_defects": false
+  }
+}
