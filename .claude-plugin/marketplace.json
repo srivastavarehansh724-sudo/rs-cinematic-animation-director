@@ -1,0 +1,18 @@
+{
+  "name": "rs-cinematic-animation-director",
+  "owner": {
+    "name": "RS Astra"
+  },
+  "metadata": {
+    "description": "Original cinematic animation director skill for Claude/Agent workflows",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "rs-cinematic-animation-director",
+      "source": "./skills/rs-cinematic-animation-director",
+      "description": "Direct original animated stories with autonomous style selection, locked characters, long-hair physics, exploded-view technical direction, ghost realism, captions-off-by-default exact sync and defect-fix QC.",
+      "version": "1.1.0"
+    }
+  ]
+}
